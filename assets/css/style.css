@@ -13,3 +13,8 @@
 .articles-feature-card{margin-top:36px}
 .contact-cards{margin-top:45px}
 .contact-note{margin-top:45px;color:var(--muted)}
+
+/* Replacements for inline presentation styles (CSP compatible) */
+.articles-feature-card{margin-top:36px}
+.contact-cards{margin-top:45px}
+.contact-note{margin-top:45px;color:var(--muted)}
