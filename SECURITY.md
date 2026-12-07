@@ -1,52 +1,50 @@
-# Security configuration
+# Security configuration (Vercel)
 
-## Why GitHub Pages scores F on HTTP header scanners
+## Hosting
 
-When `ersinozbucak.tr` points directly to GitHub Pages (`185.199.108-111.153`), GitHub's edge servers control all HTTP response headers and ignore repository-level server configs (`_headers`, `.htaccess`, Nginx config). As a result, GitHub Pages omits the standard security response headers and unconditionally sends `Access-Control-Allow-Origin: *`:
+This repository is configured as a static HTML/CSS/JavaScript site for Vercel. The root-level `vercel.json` applies HTTP response security headers to all paths. GitHub Pages does not apply these response-header rules, and the former root `_headers` file was removed because Vercel does not use that format.
 
-- `Strict-Transport-Security` (HSTS)
-- `Content-Security-Policy` (HTTP header, including `frame-ancestors`)
-- `X-Frame-Options`
-- `X-Content-Type-Options`
-- `Referrer-Policy`
-- `Permissions-Policy`
-- `Cross-Origin-Opener-Policy` / `Cross-Origin-Resource-Policy`
+## Response headers
 
-HTML `<meta>` tags cannot replace HTTP response headers for HSTS, clickjacking protection (`X-Frame-Options` / `frame-ancestors`), MIME-sniffing protection (`X-Content-Type-Options`), or `Permissions-Policy`, and HTTP header scanners only inspect HTTP response headers.
+The Vercel configuration sets:
 
-## Repository-level protections
+- `Strict-Transport-Security: max-age=31536000; includeSubDomains`
+- `Content-Security-Policy` with `frame-ancestors 'self'`, restricted script origins and `object-src 'none'`
+- `X-Frame-Options: SAMEORIGIN`
+- `X-Content-Type-Options: nosniff`
+- `Referrer-Policy: strict-origin-when-cross-origin`
+- `Permissions-Policy` disabling camera, microphone, geolocation, payment, USB and other unused device capabilities
+- `Cross-Origin-Opener-Policy: same-origin-allow-popups`
+- `Cross-Origin-Resource-Policy: same-origin`
 
-- **HTML meta fallback**: Every HTML page defines a matching `Content-Security-Policy` meta element and `strict-origin-when-cross-origin` Referrer Policy. Script execution is limited to same-origin files and the explicit Google AdSense origins used by the site; objects/plugins are blocked (`object-src 'none'`).
-- **Edge header policy (`/_headers`)**: The repository includes a root `/_headers` file containing the full HTTP response header set (HSTS, CSP with `frame-ancestors 'self'`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `Cross-Origin-Opener-Policy`, and `Cross-Origin-Resource-Policy`). Note that `Cross-Origin-Embedder-Policy: require-corp` is intentionally omitted so Google AdSense assets continue to load without CORP errors.
+No `Access-Control-Allow-Origin: *` header is configured. Vercel static hosting does not need a permissive CORS header for this site.
 
-## How to reach an A / A+ header grade
+## Content Security Policy and AdSense
 
-Choose either of the two free options below:
+The CSP is a static allowlist policy matching the current site assets and known Google advertising origins. It is not a nonce-based strict CSP. Google's AdSense documentation recommends per-response nonces because advertising resource origins can change. After deployment, verify ads and inspect the browser console for CSP violations. If AdSense requires additional sources, add only the specific origins reported by the browser rather than allowing arbitrary scripts.
 
-### Option A (Recommended): Deploy this repo on Cloudflare Pages or Netlify
+`style-src 'unsafe-inline'` remains to support styles injected by third-party advertising code. The site's own inline style attributes and executable inline scripts have been removed or moved to local files. The JSON-LD block is structured data, not executable JavaScript.
 
-Both platforms serve this static repository directly from `main` (no build command required) and **automatically apply the root `/_headers` file** without emitting `Access-Control-Allow-Origin: *`.
+`Cross-Origin-Embedder-Policy` is intentionally not enabled because it can prevent third-party ad assets from loading. COOP and CORP are set independently.
 
-1. Connect the GitHub repository to **Cloudflare Pages** (or **Netlify**) with build command empty and output directory `/`.
-2. Attach the custom domain `ersinozbucak.tr` and update your DNS records as instructed by the host.
-3. Re-scan `https://ersinozbucak.tr/` with SecurityHeaders.com and verify AdSense rendering in browser DevTools.
+## HSTS note
 
-### Option B: Keep GitHub Pages behind Cloudflare Proxy (free tier)
+HSTS includes subdomains. Keep this setting only while every active and future `*.ersinozbucak.tr` hostname is served exclusively over valid HTTPS. Do not add the `preload` directive unless the domain is intentionally being enrolled in the browser preload list.
 
-If you want to keep GitHub Pages as the origin server:
+## Vercel project settings
 
-1. Move DNS for `ersinozbucak.tr` to Cloudflare and enable **Proxied (orange cloud)** on the `A` / `AAAA` / `CNAME` records pointing to GitHub Pages, with SSL/TLS mode set to **Full (strict)**.
-2. Enable **HSTS** in **SSL/TLS → Edge Certificates → HTTP Strict Transport Security (HSTS)**:
-   - Max Age: `12 months` (`31536000`)
-   - Include subdomains: `On` (only if all `*.ersinozbucak.tr` subdomains support HTTPS)
-3. Create a **Modify Response Header** rule in **Rules → Overview → Create rule → Response Header Transform Rule** matching all incoming requests:
-   - **Remove** header: `Access-Control-Allow-Origin`
-   - **Set static** `Content-Security-Policy`:
-     `default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; frame-ancestors 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.googletagservices.com https://*.doubleclick.net 'sha256-flCeBdBliFuXxa/RikkHaeXKeUrivzyQU+sQykjHitc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://*.google.com https://*.googlesyndication.com https://*.googletagservices.com https://*.doubleclick.net; frame-src 'self' https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net; upgrade-insecure-requests`
-   - **Set static** `X-Frame-Options`: `SAMEORIGIN`
-   - **Set static** `X-Content-Type-Options`: `nosniff`
-   - **Set static** `Referrer-Policy`: `strict-origin-when-cross-origin`
-   - **Set static** `Permissions-Policy`: `accelerometer=(), autoplay=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()`
-   - **Set static** `Cross-Origin-Opener-Policy`: `same-origin-allow-popups`
-   - **Set static** `Cross-Origin-Resource-Policy`: `same-origin`
-4. Re-scan `https://ersinozbucak.tr/` and verify AdSense in browser DevTools.
+- Framework Preset: Other
+- Root Directory: `.`
+- Install Command: `npm install`
+- Build Command: `npm run build`
+- Output Directory: `.`
+
+These are also declared in `vercel.json`.
+
+## DNS cutover
+
+Add both `ersinozbucak.tr` and `www.ersinozbucak.tr` to the Vercel project first. Use the exact DNS records displayed in Vercel Project Settings → Domains. The apex domain must use an A record, not a CNAME. The existing `www` CNAME shown in Cloudflare should be retained only if its target matches Vercel's current recommendation.
+
+Keep Cloudflare records DNS-only while Vercel verifies the domain and provisions TLS. Do not delete email/security TXT records (SPF, DKIM, DMARC) or Google verification records during the website migration.
+
+After DNS cutover, verify the live response headers, page navigation, certificate images, CV PDF and AdSense behavior.
