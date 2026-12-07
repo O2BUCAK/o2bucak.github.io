@@ -17,7 +17,7 @@ A meta tag is not a substitute for these response headers. In particular, HSTS i
 
 ## Repository-level protections
 
-HTML pages define a Content Security Policy using a meta element and set a Referrer Policy. The CSP blocks plugins/objects, restricts script execution to same-origin files and the explicit Google advertising script origins used by this site, and disallows inline executable scripts. The JSON-LD organization metadata is allowed by its SHA-256 hash.
+HTML pages define a Content Security Policy using a meta element and set a Referrer Policy. The CSP blocks plugins/objects, restricts script execution to same-origin files and the explicit Google advertising script origins used by this site, and disallows inline executable scripts. The JSON-LD organization metadata is allowed by its SHA-256 hash. Inline styles are permitted to avoid interfering with Google AdSense rendering; the site's own inline style attributes were moved into the external stylesheet.
 
 The policy is intentionally limited to what can be enforced from static HTML. Meta-delivered CSP applies only to content parsed after the policy element and does not support all directives available in an HTTP CSP header. Advertising vendors may change the origins they use; validate AdSense in browser developer tools after changes.
 
