@@ -24,6 +24,7 @@ const ALLOWED_ROOT_FILES = new Set([
 app.use((req, res, next) => {
   res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
   res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader(
     'Permissions-Policy',
@@ -37,6 +38,7 @@ app.use((req, res, next) => {
     "base-uri 'self'",
     "object-src 'none'",
     "form-action 'self'",
+    "frame-ancestors 'self'",
     "script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.googletagservices.com https://*.doubleclick.net 'sha256-flCeBdBliFuXxa/RikkHaeXKeUrivzyQU+sQykjHitc='",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net",
@@ -45,11 +47,6 @@ app.use((req, res, next) => {
     "frame-src 'self' https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net",
     'upgrade-insecure-requests',
   ];
-
-  if (process.env.ENABLE_FRAME_PROTECTION === 'true') {
-    res.setHeader('X-Frame-Options', 'SAMEORIGIN');
-    cspDirectives.splice(4, 0, "frame-ancestors 'self'");
-  }
 
   res.setHeader('Content-Security-Policy', cspDirectives.join('; '));
   next();
