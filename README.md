@@ -1,91 +1,67 @@
 # O2BUCAK — Personal Website
 
-Personal website and portfolio of **Ersin ÖZBUCAK**, built with plain HTML, CSS and JavaScript and hosted on GitHub Pages.
+Personal website and portfolio of **Ersin ÖZBUCAK**.
 
-🌐 **Live website:** [https://ersinozbucak.tr](https://ersinozbucak.tr)
+**Live domain:** https://ersinozbucak.tr
 
-The site brings together professional experience, infrastructure and open-source interests, personal projects, certifications, and contact information.
-
-## Features
-
-- Responsive, single-page portfolio homepage
-- Turkish and English language support
-- Sections for personal introduction, Enterprise Reference Architecture, projects, certifications, professional experience, and current interests
-- Dedicated contact and privacy policy pages
-- Project, professional network, and GitHub links
-- SEO metadata, canonical URL, Open Graph metadata, and structured data
-- Google AdSense verification snippet included in the page headers
+Built with plain HTML, CSS and vanilla JavaScript. The repository is configured for static deployment on Vercel; no frontend framework or generated build output is required.
 
 ## Pages
 
-| File | Description |
+| File | Purpose |
 | --- | --- |
-| `index.html` | Main portfolio and project overview |
-| `contact.html` | Contact and professional links |
+| `index.html` | Home |
+| `architecture.html` | Enterprise Reference Architecture |
+| `projects.html` | VibeCoding projects |
+| `certifications.html` | Certifications and training |
+| `about.html` | About and professional background |
+| `now.html` | Now and tools |
+| `articles.html` | Medium writing hub |
+| `contact.html` | Contact |
 | `privacy.html` | Privacy policy |
-| `CNAME` | Custom domain configuration for `ersinozbucak.tr` |
-
-## Project Structure
-
-```text
-.
-├── index.html
-├── contact.html
-├── privacy.html
-├── CNAME
-├── README.md
-├── llms.txt
-└── assets/
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── main.js
-    ├── documents/
-    │   └── Ersin-Ozbucak-CV.pdf
-    ├── images/
-    │   └── ...
-    └── favicon.svg
-```
 
 ## Technology
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- GitHub Pages
-- Google AdSense
+- HTML5, CSS3 and vanilla JavaScript
+- Vercel static hosting and Git-based deployments
+- `vercel.json` for HTTP response security headers and deployment settings
+- Google AdSense loader
 
-No frontend framework, package manager, or build pipeline is required.
+## Vercel deployment
 
-## Deployment
+Import `O2BUCAK/o2bucak.github.io` into Vercel and use the repository root as the project root.
 
-The repository is configured for **GitHub Pages** and uses the custom domain declared in the `CNAME` file.
+Project settings (also defined in `vercel.json`):
 
-To deploy:
+- Framework Preset: **Other**
+- Root Directory: `./`
+- Install Command: `npm install`
+- Build Command: `npm run build`
+- Output Directory: `.`
 
-1. Push changes to the `main` branch.
-2. In the repository, open **Settings → Pages**.
-3. Select `main` as the deployment branch if GitHub Pages is not already configured.
-4. Ensure the custom domain is set to `ersinozbucak.tr` and DNS records point to GitHub Pages.
+Connect the `main` branch for production deployments. Every commit to `main` will trigger a new deployment after the Git integration is enabled.
 
-GitHub Pages publishes the static files directly; there is no build step.
+Add both `ersinozbucak.tr` and `www.ersinozbucak.tr` in Project Settings → Domains. Copy the exact records Vercel shows into Cloudflare DNS. Use an A record for the apex (`@`) and a CNAME for `www`; never add a CNAME at the zone apex. Keep the website records DNS-only while Vercel validates DNS and provisions HTTPS.
 
-## Local Preview
+The legacy `CNAME` file is retained for now so the existing GitHub Pages setup can be rolled back until the Vercel domain cutover is complete. It is not used by Vercel.
 
-You can open `index.html` directly in a browser. For a local HTTP preview, run:
+## Local preview
+
+For a simple static preview, run:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit [http://localhost:8000](http://localhost:8000).
+Then open http://localhost:8000.
 
-## Notes
+The optional Express preview server can also be run with:
 
-- Keep the `CNAME` file in the repository root to preserve the custom domain configuration.
-- Update the privacy policy whenever the site's data collection or third-party services change.
-- The AdSense snippet is installed for site verification. Ad serving remains subject to Google's review and approval.
+```bash
+npm install
+npm run dev
+```
 
-## License
+## Security
 
-Unless otherwise stated, the website's original content, personal materials, and branding belong to Ersin ÖZBUCAK. Contact the owner before reusing them.
+See [SECURITY.md](SECURITY.md) for the response-header policy, CSP/AdSense notes and DNS migration checklist.
