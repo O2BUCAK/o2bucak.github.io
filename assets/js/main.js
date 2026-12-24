@@ -67,3 +67,20 @@ setupArchitectureSection();renderCertifications();setSocialLinks();setupCertific
 const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
 let chosen='tr';try{chosen=localStorage.getItem('o2bucak-language')||'tr';}catch(e){}
 setLanguage(chosen);
+
+function setupMobileNavigation(){
+ const toggle=document.querySelector('.nav-toggle');
+ const nav=document.getElementById('site-navigation');
+ if(!toggle||!nav)return;
+ const label=(open)=>document.documentElement.lang==='en'?(open?'Close menu':'Open menu'):(open?'Menüyü kapat':'Menüyü aç');
+ const close=()=>{nav.classList.remove('is-open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label',label(false));};
+ toggle.addEventListener('click',()=>{
+  const open=!nav.classList.contains('is-open');
+  nav.classList.toggle('is-open',open);
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.setAttribute('aria-label',label(open));
+ });
+ nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',close));
+ document.addEventListener('keydown',event=>{if(event.key==='Escape')close();});
+}
+setupMobileNavigation();
