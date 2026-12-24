@@ -1,7 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="O2BUCAK">
-<rect width="64" height="64" rx="15" fill="#050608"/>
-<circle cx="32" cy="32" r="25" fill="none" stroke="#f5f7fa" stroke-width="2.6"/>
-<path d="M25 7a26 26 0 0 1 31 25" fill="none" stroke="#168fe5" stroke-width="2.5" stroke-linecap="round"/>
-<path d="M8 34A26 26 0 0 1 17 11" fill="none" stroke="#ed1b3b" stroke-width="2.5" stroke-linecap="round"/>
-<text x="32" y="39" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="900" fill="#f5f7fa">O<tspan fill="#168fe5">2</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="O2BUCAK">
+  <image href="/assets/images/brand/o2bucak-original.webp" x="-63" y="-63" width="1177" height="662" preserveAspectRatio="none"/>
 </svg>

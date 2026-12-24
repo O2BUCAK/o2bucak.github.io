@@ -1,0 +1,23 @@
+/* O2BUCAK original logo — supplied master artwork, not a redraw. */
+.site-header .brand{display:block;flex:0 0 auto;width:160px;min-width:0;line-height:0}
+.site-header .brand-mark{display:block;width:100%;height:auto;max-width:none;object-fit:contain;filter:none}
+.site-header .brand-copy{display:none!important}
+.site-header .nav-wrap{min-height:98px}
+.hero-card-brand{display:block;margin:-3px -3px 27px;padding:0;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:17px;background:#000;line-height:0}
+.hero-card-brand img{display:block;width:100%;height:auto;max-width:none;flex:none;filter:none}
+.hero-card-brand .brand-slogan{display:none!important}
+.contact-brand-art{display:block;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:#000;line-height:0}
+.contact-brand-art img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;filter:none}
+.contact-brand-art span{display:none!important}
+.now-page-heading>img{display:block;width:min(100%,320px);height:auto;object-fit:contain;align-self:center}
+.privacy-heading>img{display:block;width:min(100%,280px);height:auto;object-fit:contain}
+@media(max-width:980px){
+ .site-header .brand{width:132px}
+ .site-header .nav-wrap{min-height:86px}
+}
+@media(max-width:600px){
+ .site-header .brand{width:116px}
+ .site-header .nav-wrap{min-height:78px}
+ .now-page-heading>img{width:min(100%,240px)}
+ .privacy-heading>img{width:min(100%,220px)}
+}
