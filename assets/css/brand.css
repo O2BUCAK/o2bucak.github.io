@@ -21,3 +21,47 @@
  .now-page-heading>img{width:min(100%,240px)}
  .privacy-heading>img{width:min(100%,220px)}
 }
+
+/* Header logo: use the emblem portion at a legible size, with the slogan beside it.
+   Keep the complete supplied horizontal artwork for in-page brand panels. */
+.site-header .brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  width:auto;
+  min-width:0;
+  flex:0 0 auto;
+  line-height:1;
+}
+.site-header .brand-mark{
+  display:block;
+  width:60px;
+  height:60px;
+  max-width:none;
+  object-fit:cover;
+  object-position:left center;
+  border-radius:50%;
+  filter:none;
+}
+.site-header .brand-copy{
+  display:flex!important;
+  min-width:0;
+  flex-direction:column;
+  gap:0;
+}
+.site-header .brand-name{display:none}
+.site-header .brand-copy small{
+  display:block;
+  margin:0;
+  color:#f5f7fa;
+  font-size:.58rem;
+  font-weight:800;
+  line-height:1.4;
+  letter-spacing:.07em;
+  white-space:normal;
+  max-width:120px;
+}
+@media(max-width:600px){
+  .site-header .brand-mark{width:52px;height:52px}
+  .site-header .brand-copy small{max-width:108px;font-size:.52rem}
+}
