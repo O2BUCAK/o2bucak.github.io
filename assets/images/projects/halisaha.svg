@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0d362a"/><stop offset="1" stop-color="#07120f"/></linearGradient></defs><rect width="720" height="360" rx="24" fill="url(#g)"/><g transform="translate(70 30)" fill="none" stroke="#9dd9b1" stroke-opacity=".5" stroke-width="3"><rect x="0" y="0" width="580" height="300" rx="8"/><path d="M290 0v300M0 150h580"/><circle cx="290" cy="150" r="62"/><rect x="0" y="80" width="90" height="140"/><rect x="490" y="80" width="90" height="140"/><rect x="0" y="112" width="34" height="76"/><rect x="546" y="112" width="34" height="76"/></g><g fill="#168fe5" stroke="#e5f6ec" stroke-width="3"><circle cx="175" cy="105" r="14"/><circle cx="265" cy="190" r="14"/><circle cx="350" cy="100" r="14"/><circle cx="445" cy="210" r="14"/><circle cx="555" cy="125" r="14"/></g><g fill="#ed1b3b" stroke="#fff" stroke-width="3"><circle cx="220" cy="245" r="14"/><circle cx="330" cy="230" r="14"/><circle cx="465" cy="95" r="14"/><circle cx="520" cy="260" r="14"/></g><path d="m360 164 26 14-26 14-26-14z" fill="#fff" opacity=".85"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-hidden="true">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset=".56" stop-color="#090e16"/><stop offset="1" stop-color="#05080d"/></linearGradient>
+ <radialGradient id="blueGlow"><stop stop-color="#168fe5" stop-opacity=".34"/><stop offset="1" stop-color="#168fe5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="redGlow"><stop stop-color="#ed1b3b" stop-opacity=".24"/><stop offset="1" stop-color="#ed1b3b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24384b" stop-opacity=".92"/><stop offset="1" stop-color="#0b131e" stop-opacity=".97"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bcff5" stroke-opacity=".08"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="360" rx="26" fill="url(#bg)"/>
+<rect width="720" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="615" cy="64" r="230" fill="url(#blueGlow)"/>
+<circle cx="102" cy="318" r="210" fill="url(#redGlow)"/>
+
+ <g filter="url(#shadow)">
+  <rect x="60" y="38" width="600" height="284" rx="24" fill="#0b1d18" stroke="#4da47a" stroke-opacity=".8" stroke-width="2"/>
+  <rect x="78" y="56" width="564" height="248" rx="13" fill="#0d4931"/>
+  <g opacity=".35" fill="#1d7049"><path d="M78 56h70v248H78zm140 0h70v248h-70zm140 0h70v248h-70zm140 0h70v248h-70z"/></g>
+  <rect x="100" y="75" width="520" height="210" rx="8" fill="none" stroke="#d5f2df" stroke-opacity=".78" stroke-width="3"/>
+  <path d="M360 75v210M100 180h520" stroke="#d5f2df" stroke-opacity=".7" stroke-width="3"/>
+  <circle cx="360" cy="180" r="55" fill="none" stroke="#d5f2df" stroke-opacity=".72" stroke-width="3"/>
+  <rect x="100" y="132" width="66" height="96" fill="none" stroke="#d5f2df" stroke-opacity=".75" stroke-width="3"/>
+  <rect x="554" y="132" width="66" height="96" fill="none" stroke="#d5f2df" stroke-opacity=".75" stroke-width="3"/>
+  <rect x="100" y="155" width="22" height="50" fill="none" stroke="#d5f2df" stroke-width="3"/>
+  <rect x="598" y="155" width="22" height="50" fill="none" stroke="#d5f2df" stroke-width="3"/>
+ </g>
+ <path d="M165 115Q248 64 310 143T470 134T565 220" fill="none" stroke="#8bd8ff" stroke-width="4" stroke-dasharray="8 10" stroke-linecap="round"/>
+ <g fill="#168fe5" stroke="#e7f5ff" stroke-width="3">
+  <circle cx="190" cy="135" r="14"/><circle cx="278" cy="106" r="14"/><circle cx="330" cy="225" r="14"/><circle cx="438" cy="116" r="14"/><circle cx="505" cy="188" r="14"/>
+ </g>
+ <g fill="#ed1b3b" stroke="#fff" stroke-width="3">
+  <circle cx="220" cy="240" r="14"/><circle cx="300" cy="178" r="14"/><circle cx="398" cy="245" r="14"/><circle cx="520" cy="105" r="14"/>
+ </g>
+ <g transform="translate(566 230)" filter="url(#shadow)"><circle r="39" fill="#f5f7fa"/><path d="m0-18 16 11-6 19h-20l-6-19z" fill="#17222c"/><path d="m-16-7-17-3m43 3 17-3m-17 22 10 15m-20-15-10 15" stroke="#17222c" stroke-width="7" stroke-linecap="round"/></g>
+ 
+</svg>
