@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#251a3d"/><stop offset="1" stop-color="#090a13"/></linearGradient></defs><rect width="720" height="360" rx="24" fill="url(#g)"/><g transform="translate(88 62)"><rect width="544" height="236" rx="18" fill="#11121e" stroke="#7054a7" stroke-width="2"/><rect x="22" y="22" width="500" height="192" rx="10" fill="#1d1c31" stroke="#3b3158"/><path d="M55 22 100 214m40-192 45 192m40-192 45 192m40-192 45 192m40-192 45 192m40-192 45 192" stroke="#7a5bc0" stroke-width="2" opacity=".18"/><path d="M272 87 272 149 330 118z" fill="#f5f7fa"/><circle cx="272" cy="118" r="56" fill="none" stroke="#ed1b3b" stroke-width="3"/></g><g stroke="#168fe5" stroke-width="4" fill="none"><path d="M185 64 270 40 360 82 448 40 540 72"/><path d="M270 40 300 138 448 40 488 190"/></g><g fill="#168fe5"><circle cx="185" cy="64" r="8"/><circle cx="270" cy="40" r="8"/><circle cx="360" cy="82" r="8"/><circle cx="448" cy="40" r="8"/><circle cx="540" cy="72" r="8"/></g><g fill="#ed1b3b"><circle cx="300" cy="138" r="8"/><circle cx="488" cy="190" r="8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-hidden="true">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset=".56" stop-color="#090e16"/><stop offset="1" stop-color="#05080d"/></linearGradient>
+ <radialGradient id="blueGlow"><stop stop-color="#168fe5" stop-opacity=".34"/><stop offset="1" stop-color="#168fe5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="redGlow"><stop stop-color="#ed1b3b" stop-opacity=".24"/><stop offset="1" stop-color="#ed1b3b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24384b" stop-opacity=".92"/><stop offset="1" stop-color="#0b131e" stop-opacity=".97"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bcff5" stroke-opacity=".08"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="360" rx="26" fill="url(#bg)"/>
+<rect width="720" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="615" cy="64" r="230" fill="url(#blueGlow)"/>
+<circle cx="102" cy="318" r="210" fill="url(#redGlow)"/>
+
+ <g filter="url(#shadow)">
+  <rect x="56" y="54" width="316" height="252" rx="24" fill="url(#glass)" stroke="#8867bd" stroke-width="2"/>
+  <rect x="78" y="76" width="272" height="208" rx="14" fill="#17172a" stroke="#574177" stroke-width="2"/>
+  <path d="M94 84h240v32H94zM94 246h240v30H94z" fill="#2c2144"/>
+  <g fill="#b99ae7" opacity=".75"><rect x="108" y="90" width="34" height="18" rx="4"/><rect x="156" y="90" width="34" height="18" rx="4"/><rect x="204" y="90" width="34" height="18" rx="4"/><rect x="252" y="90" width="34" height="18" rx="4"/><rect x="108" y="253" width="34" height="16" rx="4"/><rect x="156" y="253" width="34" height="16" rx="4"/><rect x="204" y="253" width="34" height="16" rx="4"/><rect x="252" y="253" width="34" height="16" rx="4"/></g>
+  <circle cx="214" cy="180" r="68" fill="#100f1d" stroke="#b99ae7" stroke-width="3"/>
+  <circle cx="214" cy="180" r="48" fill="none" stroke="#ed1b3b" stroke-width="3" stroke-dasharray="7 8"/>
+  <path d="M202 150v60l48-30z" fill="#f5f7fa"/>
+ </g>
+ <g stroke="#7bbfff" stroke-width="4" fill="none" opacity=".9">
+  <path d="M408 88 520 66 630 126 538 202 430 260 520 66 630 126"/>
+  <path d="M408 88 430 260 538 202 630 126"/>
+ </g>
+ <g fill="#14283c" stroke="#168fe5" stroke-width="4"><circle cx="408" cy="88" r="25"/><circle cx="520" cy="66" r="25"/><circle cx="630" cy="126" r="25"/><circle cx="538" cy="202" r="25"/><circle cx="430" cy="260" r="25"/></g>
+ <g fill="#ed1b3b"><circle cx="408" cy="88" r="8"/><circle cx="630" cy="126" r="8"/><circle cx="430" cy="260" r="8"/></g>
+ <path d="M475 126q38-27 72 0" stroke="#b99ae7" stroke-width="4" fill="none" stroke-linecap="round"/>
+ 
+</svg>
