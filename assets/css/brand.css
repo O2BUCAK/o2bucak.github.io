@@ -28,7 +28,6 @@
 .site-header .brand-copy{display:none!important}
 
 /* In-page logo panels use the same original artwork. */
-.hero-card-brand,
 .contact-brand-art{
   display:block;
   padding:0;
@@ -38,8 +37,6 @@
   background:#000;
   line-height:0;
 }
-.hero-card-brand{margin:-3px -3px 27px}
-.hero-card-brand img,
 .contact-brand-art img{
   display:block;
   width:100%;
@@ -48,7 +45,6 @@
   object-fit:contain;
   filter:none;
 }
-.hero-card-brand .brand-slogan,
 .contact-brand-art span{display:none!important}
 .contact-brand-art{width:min(100%,420px)}
 .now-page-heading>img{
