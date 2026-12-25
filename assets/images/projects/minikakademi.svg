@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#18334b"/><stop offset="1" stop-color="#0a0e16"/></linearGradient></defs><rect width="720" height="360" rx="24" fill="url(#g)"/><circle cx="580" cy="82" r="170" fill="#168fe5" opacity=".1"/><g transform="translate(110 50)"><rect x="0" y="10" width="500" height="250" rx="22" fill="#111a25" stroke="#42627e" stroke-width="2"/><rect x="28" y="38" width="444" height="194" rx="15" fill="#0b111a"/><g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle"><text x="132" y="170" font-size="115" fill="#168fe5">A</text><text x="252" y="170" font-size="115" fill="#f5f7fa">B</text><text x="372" y="170" font-size="115" fill="#ed1b3b">C</text></g><path d="M65 204h372" stroke="#f5f7fa" stroke-opacity=".2" stroke-width="3"/></g><g fill="none" stroke="#f5f7fa" stroke-width="5" stroke-linecap="round"><path d="m86 82 20-22 20 22m-20-22v42"/><path d="m590 275 20 20 20-20m-20 20v-42"/></g><circle cx="85" cy="270" r="10" fill="#ed1b3b"/><circle cx="630" cy="80" r="8" fill="#168fe5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-hidden="true">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset=".56" stop-color="#090e16"/><stop offset="1" stop-color="#05080d"/></linearGradient>
+ <radialGradient id="blueGlow"><stop stop-color="#168fe5" stop-opacity=".34"/><stop offset="1" stop-color="#168fe5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="redGlow"><stop stop-color="#ed1b3b" stop-opacity=".24"/><stop offset="1" stop-color="#ed1b3b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24384b" stop-opacity=".92"/><stop offset="1" stop-color="#0b131e" stop-opacity=".97"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bcff5" stroke-opacity=".08"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="360" rx="26" fill="url(#bg)"/>
+<rect width="720" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="615" cy="64" r="230" fill="url(#blueGlow)"/>
+<circle cx="102" cy="318" r="210" fill="url(#redGlow)"/>
+
+ <g filter="url(#shadow)">
+  <rect x="74" y="44" width="572" height="272" rx="28" fill="#26374e" stroke="#7da8ce" stroke-width="3"/>
+  <rect x="93" y="62" width="534" height="236" rx="18" fill="#101b2b" stroke="#526f91" stroke-width="2"/>
+  <circle cx="112" cy="180" r="5" fill="#d5e8fb"/><circle cx="608" cy="180" r="5" fill="#d5e8fb"/>
+  <rect x="125" y="88" width="148" height="172" rx="18" fill="#193a59" stroke="#168fe5" stroke-width="3"/>
+  <rect x="286" y="88" width="148" height="172" rx="18" fill="#352b4d" stroke="#b99ae7" stroke-width="3"/>
+  <rect x="447" y="88" width="148" height="172" rx="18" fill="#4a2831" stroke="#ed1b3b" stroke-width="3"/>
+  <g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">
+   <text x="199" y="202" font-size="94" fill="#7bc8fa">A</text>
+   <text x="360" y="202" font-size="94" fill="#d7c5ff">B</text>
+   <text x="521" y="202" font-size="94" fill="#ff9bad">C</text>
+  </g>
+  <g fill="#f5f7fa"><circle cx="199" cy="226" r="7"/><rect x="347" y="221" width="26" height="12" rx="6"/><path d="M507 226h28" stroke="#f5f7fa" stroke-width="8" stroke-linecap="round"/></g>
+ </g>
+ <g filter="url(#shadow)"><path d="m66 275 38-42 38 42-38 42z" fill="#ed1b3b"/><path d="m585 58 35-39 35 39-35 39z" fill="#168fe5"/></g>
+ <g fill="#f4d27e"><circle cx="64" cy="90" r="8"/><circle cx="658" cy="260" r="10"/><path d="m78 126 10-18 10 18z"/></g>
+ 
+</svg>
