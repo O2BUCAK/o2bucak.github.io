@@ -1,19 +1,16 @@
-/* O2BUCAK brand assets.
-   The header uses the complete supplied horizontal logo as one image.
-   No cropping, masking, separate slogan text, or forced square dimensions. */
-
-/* Shared site header */
+/* O2BUCAK logo reset — single source of truth: o2bucak-logo.webp */
 .site-header .nav-wrap{
   min-height:0;
   padding-top:10px;
   padding-bottom:10px;
-  gap:18px;
+  gap:16px;
+  align-items:center;
 }
 .site-header .brand{
   display:block;
-  width:218px;
+  width:210px;
   min-width:0;
-  flex:0 0 218px;
+  flex:0 0 210px;
   margin:0;
   line-height:0;
 }
@@ -28,22 +25,22 @@
   border-radius:0;
   filter:none;
 }
-.site-header .brand-copy{
-  display:none!important;
-}
+.site-header .brand-copy{display:none!important}
 
-/* Original horizontal artwork in page content */
-.hero-card-brand{
+/* In-page logo panels use the same original artwork. */
+.hero-card-brand,
+.contact-brand-art{
   display:block;
-  margin:-3px -3px 27px;
   padding:0;
   overflow:hidden;
   border:1px solid rgba(255,255,255,.12);
-  border-radius:17px;
+  border-radius:16px;
   background:#000;
   line-height:0;
 }
-.hero-card-brand img{
+.hero-card-brand{margin:-3px -3px 27px}
+.hero-card-brand img,
+.contact-brand-art img{
   display:block;
   width:100%;
   height:auto;
@@ -51,27 +48,9 @@
   object-fit:contain;
   filter:none;
 }
-.hero-card-brand .brand-slogan{display:none!important}
-
-.contact-brand-art{
-  display:block;
-  width:min(100%,420px);
-  overflow:hidden;
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:18px;
-  background:#000;
-  line-height:0;
-}
-.contact-brand-art img{
-  display:block;
-  width:100%;
-  height:auto;
-  max-width:100%;
-  object-fit:contain;
-  filter:none;
-}
+.hero-card-brand .brand-slogan,
 .contact-brand-art span{display:none!important}
-
+.contact-brand-art{width:min(100%,420px)}
 .now-page-heading>img{
   display:block;
   width:min(100%,320px);
@@ -85,40 +64,19 @@
   height:auto;
   object-fit:contain;
 }
-
-/* Compact desktop and tablet */
 @media(max-width:1160px) and (min-width:981px){
-  .site-header .brand{
-    width:190px;
-    flex-basis:190px;
-  }
-  .site-header .nav-wrap{gap:12px}
+  .site-header .brand{width:185px;flex-basis:185px}
+  .site-header .nav-wrap{gap:10px}
 }
-
-/* Mobile navigation: keep the full lockup visible beside language/menu controls */
 @media(max-width:980px){
-  .site-header .nav-wrap{
-    min-height:0;
-    padding-top:8px;
-    padding-bottom:8px;
-    gap:12px;
-  }
-  .site-header .brand{
-    width:184px;
-    flex-basis:184px;
-  }
+  .site-header .nav-wrap{min-height:0;padding-top:8px;padding-bottom:8px;gap:10px}
+  .site-header .brand{width:164px;flex-basis:164px}
 }
 @media(max-width:600px){
-  .site-header .brand{
-    width:168px;
-    flex-basis:168px;
-  }
+  .site-header .brand{width:148px;flex-basis:148px}
   .now-page-heading>img{width:min(100%,240px)}
   .privacy-heading>img{width:min(100%,220px)}
 }
 @media(max-width:360px){
-  .site-header .brand{
-    width:150px;
-    flex-basis:150px;
-  }
+  .site-header .brand{width:136px;flex-basis:136px}
 }
