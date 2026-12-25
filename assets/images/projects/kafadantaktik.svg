@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#3a1520"/><stop offset="1" stop-color="#0c0c12"/></linearGradient></defs><rect width="720" height="360" rx="24" fill="url(#g)"/><g transform="translate(70 34)" fill="none" stroke="#e6b4bd" stroke-opacity=".45" stroke-width="3"><rect width="580" height="292" rx="9"/><path d="M290 0v292M0 146h580"/><circle cx="290" cy="146" r="58"/><rect x="0" y="77" width="72" height="138"/><rect x="508" y="77" width="72" height="138"/></g><g fill="#168fe5" stroke="#f5f7fa" stroke-width="3"><circle cx="166" cy="112" r="13"/><circle cx="260" cy="90" r="13"/><circle cx="350" cy="170" r="13"/><circle cx="260" cy="260" r="13"/><circle cx="450" cy="106" r="13"/></g><g fill="#ed1b3b" stroke="#fff" stroke-width="3"><circle cx="220" cy="170" r="13"/><circle cx="355" cy="90" r="13"/><circle cx="465" cy="250" r="13"/><circle cx="548" cy="165" r="13"/></g><g transform="translate(520 54)"><path d="m0 0 60 18v55L0 91-60 73V18z" fill="#10151d" stroke="#fff" stroke-width="3"/><text x="0" y="58" font-family="monospace" font-size="34" fill="#168fe5" font-weight="bold" text-anchor="middle">d20</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-hidden="true">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset=".56" stop-color="#090e16"/><stop offset="1" stop-color="#05080d"/></linearGradient>
+ <radialGradient id="blueGlow"><stop stop-color="#168fe5" stop-opacity=".34"/><stop offset="1" stop-color="#168fe5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="redGlow"><stop stop-color="#ed1b3b" stop-opacity=".24"/><stop offset="1" stop-color="#ed1b3b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24384b" stop-opacity=".92"/><stop offset="1" stop-color="#0b131e" stop-opacity=".97"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bcff5" stroke-opacity=".08"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="360" rx="26" fill="url(#bg)"/>
+<rect width="720" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="615" cy="64" r="230" fill="url(#blueGlow)"/>
+<circle cx="102" cy="318" r="210" fill="url(#redGlow)"/>
+
+ <g filter="url(#shadow)">
+  <rect x="56" y="48" width="430" height="264" rx="22" fill="#0b2d23" stroke="#4c936f" stroke-width="2"/>
+  <rect x="76" y="68" width="390" height="224" rx="12" fill="#0d5536"/>
+  <g opacity=".32" fill="#1d7850"><path d="M76 68h65v224H76zm130 0h65v224h-65zm130 0h65v224h-65z"/></g>
+  <rect x="94" y="85" width="354" height="190" rx="6" fill="none" stroke="#d5f2df" stroke-opacity=".72" stroke-width="2"/>
+  <path d="M271 85v190M94 180h354" stroke="#d5f2df" stroke-opacity=".6" stroke-width="2"/>
+  <circle cx="271" cy="180" r="45" fill="none" stroke="#d5f2df" stroke-opacity=".6" stroke-width="2"/>
+ </g>
+ <g fill="#168fe5" stroke="#f5f7fa" stroke-width="3"><circle cx="150" cy="132" r="13"/><circle cx="220" cy="110" r="13"/><circle cx="315" cy="132" r="13"/><circle cx="395" cy="110" r="13"/><circle cx="270" cy="238" r="13"/></g>
+ <g fill="#ed1b3b" stroke="#fff" stroke-width="3"><circle cx="168" cy="225" r="13"/><circle cx="350" cy="225" r="13"/><circle cx="420" cy="180" r="13"/></g>
+ <path d="M150 132Q190 65 220 110T315 132T395 110" fill="none" stroke="#cbeeff" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>
+ <g transform="translate(565 176)" filter="url(#shadow)">
+  <path d="M0-102 84-54 84 54 0 102-84 54-84-54z" fill="#172332" stroke="#e5edf4" stroke-width="4"/>
+  <path d="M0-102 84-54 0-5-84-54z" fill="#223b52" stroke="#168fe5" stroke-width="3"/>
+  <path d="M-84-54 0-5v107l-84-48z" fill="#111b28" stroke="#ed1b3b" stroke-width="3"/>
+  <path d="M84-54 0-5v107l84-48z" fill="#18283a" stroke="#6dbcf2" stroke-width="3"/>
+  <text x="0" y="30" fill="#f5f7fa" font-family="monospace" font-size="34" font-weight="900" text-anchor="middle">20</text>
+ </g>
+ 
+</svg>
