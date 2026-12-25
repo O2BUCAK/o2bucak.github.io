@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#102d45"/><stop offset="1" stop-color="#080d15"/></linearGradient></defs><rect width="720" height="360" rx="24" fill="url(#g)"/><g stroke="#168fe5" stroke-opacity=".55" stroke-width="3" fill="none"><path d="M360 95 190 180 360 265 530 180 360 95M190 180H530M360 95v170M190 180 275 90 445 270 530 180M190 180 275 270 445 90 530 180"/></g><g fill="#112a40" stroke="#168fe5" stroke-width="4"><rect x="314" y="50" width="92" height="50" rx="12"/><rect x="120" y="155" width="140" height="50" rx="12"/><rect x="290" y="245" width="140" height="50" rx="12"/><rect x="460" y="155" width="140" height="50" rx="12"/></g><g fill="#f5f7fa" font-family="monospace" font-size="19" font-weight="bold" text-anchor="middle"><text x="360" y="82">/24</text><text x="190" y="187">10.10.10.0</text><text x="360" y="277">HOSTS</text><text x="530" y="187">10.10.20.0</text></g><g fill="#ed1b3b"><circle cx="360" cy="180" r="16"/><circle cx="275" cy="90" r="7"/><circle cx="445" cy="270" r="7"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-hidden="true">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d2a"/><stop offset=".56" stop-color="#090e16"/><stop offset="1" stop-color="#05080d"/></linearGradient>
+ <radialGradient id="blueGlow"><stop stop-color="#168fe5" stop-opacity=".34"/><stop offset="1" stop-color="#168fe5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="redGlow"><stop stop-color="#ed1b3b" stop-opacity=".24"/><stop offset="1" stop-color="#ed1b3b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24384b" stop-opacity=".92"/><stop offset="1" stop-color="#0b131e" stop-opacity=".97"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bcff5" stroke-opacity=".08"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="720" height="360" rx="26" fill="url(#bg)"/>
+<rect width="720" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="615" cy="64" r="230" fill="url(#blueGlow)"/>
+<circle cx="102" cy="318" r="210" fill="url(#redGlow)"/>
+
+ <g stroke="#317ca9" stroke-opacity=".65" stroke-width="4" fill="none">
+  <path d="M360 172V95M360 172 190 265M360 172 530 265M360 172 190 98M360 172 530 98"/>
+  <path d="M190 98H530M190 265H530"/>
+ </g>
+ <g filter="url(#shadow)">
+  <rect x="268" y="121" width="184" height="110" rx="20" fill="url(#glass)" stroke="#4aa8e8" stroke-width="3"/>
+  <rect x="290" y="145" width="140" height="62" rx="12" fill="#0a121b" stroke="#345b76" stroke-width="2"/>
+  <g fill="#168fe5"><circle cx="314" cy="176" r="7"/><circle cx="339" cy="176" r="7"/><circle cx="364" cy="176" r="7"/></g>
+  <path d="M390 176h21" stroke="#f5f7fa" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <g fill="#101d2a" stroke="#168fe5" stroke-width="3" filter="url(#shadow)">
+  <rect x="108" y="52" width="164" height="88" rx="16"/><rect x="448" y="52" width="164" height="88" rx="16"/>
+  <rect x="108" y="220" width="164" height="88" rx="16"/><rect x="448" y="220" width="164" height="88" rx="16"/>
+ </g>
+ <g fill="#f5f7fa" font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">
+  <text x="190" y="88">192.168.1.0</text><text x="190" y="113" fill="#78caff">/24</text>
+  <text x="530" y="88">192.168.2.0</text><text x="530" y="113" fill="#78caff">/24</text>
+  <text x="190" y="256">10.0.10.0</text><text x="190" y="281" fill="#78caff">/24</text>
+  <text x="530" y="256">10.0.20.0</text><text x="530" y="281" fill="#78caff">/24</text>
+ </g>
+ <g fill="#ed1b3b"><circle cx="360" cy="172" r="8"/><circle cx="190" cy="98" r="6"/><circle cx="530" cy="265" r="6"/></g>
+ 
+</svg>
